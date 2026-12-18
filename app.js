@@ -1,4 +1,4 @@
-import { createAttempt, setAnswer, evaluateAttempt } from './quiz-core.js';
+import { createAttempt, setAnswer, evaluateAttempt, setMatchingAnswer, selectedMatchOptions } from './quiz-core.js';
 
 const app = document.querySelector('#app');
 const headerContext = document.querySelector('#header-context');
@@ -55,25 +55,44 @@ function validateBank(bank) {
 
   const questionIds = new Set();
   for (const question of bank.questions) {
-    const options = question.options;
-    const correct = question.correctOptionIds;
-    if (question.id == null || questionIds.has(question.id) || !question.question ||
-        !['single', 'multiple'].includes(question.type) ||
-        !Array.isArray(options) || !options.length ||
-        !Array.isArray(correct) || !correct.length ||
-        (question.type === 'single' && correct.length !== 1)) {
+    if (question.id == null || questionIds.has(question.id)) {
       throw new Error('Некорректный вопрос в банке');
     }
-
-    const optionIds = new Set(options.map(option => option.id));
-    if (optionIds.size !== options.length ||
-        options.some(option => typeof option.id !== 'string' || !option.text) ||
-        new Set(correct).size !== correct.length ||
-        correct.some(id => !optionIds.has(id))) {
-      throw new Error('Некорректные варианты ответа в банке');
+    for (const version of [question, ...(question.variants ?? [])]) {
+      validateQuestionVersion(version);
     }
-
     questionIds.add(question.id);
+  }
+}
+
+function validateQuestionVersion(question) {
+  const { options, type, matches, matchingMode } = question;
+  if (!question.question || !['single', 'multiple', 'matching'].includes(type) ||
+      !Array.isArray(options) || !options.length) {
+    throw new Error('Некорректный вопрос в банке');
+  }
+
+  const optionIds = new Set(options.map(option => option.id));
+  if (optionIds.size !== options.length ||
+      options.some(option => typeof option.id !== 'string' || !option.text)) {
+    throw new Error('Некорректные варианты ответа в банке');
+  }
+
+  if (type === 'matching' &&
+      (!['one_to_one', 'one_to_many'].includes(matchingMode) ||
+        !Array.isArray(matches) || !matches.length ||
+        matches.some(item => typeof item.id !== 'string' || !item.text) ||
+        new Set(matches.map(item => item.id)).size !== matches.length)) {
+    throw new Error('Некорректное задание на соответствие');
+  }
+
+  const answerSets = type === 'matching' ? matches.map(item => item.correctOptionIds) : [question.correctOptionIds];
+  const onlyOne = type === 'single' || (type === 'matching' && matchingMode === 'one_to_one');
+  for (const correct of answerSets) {
+    if (!Array.isArray(correct) || !correct.length || (onlyOne && correct.length !== 1) ||
+        new Set(correct).size !== correct.length || correct.some(id => !optionIds.has(id))) {
+      throw new Error('Некорректный ключ ответов');
+    }
   }
 }
 
@@ -129,7 +148,8 @@ function renderCatalog({ failed = 0 } = {}) {
       </div>
       <div class="test-list">
         ${tests.map((test, index) => {
-          const multiple = test.questions.filter(question => question.type === 'multiple').length;
+          const hasMatching = test.questions.some(question => question.type === 'matching');
+          const hasMultiple = test.questions.some(question => question.type === 'multiple');
           return `
             <article class="test-card view-enter">
               <div>
@@ -138,7 +158,7 @@ function renderCatalog({ failed = 0 } = {}) {
                 ${test.description ? `<p>${html(test.description)}</p>` : ''}
                 <div class="test-meta">
                   <span><strong>${questionCount(test.questions.length)}</strong></span>
-                  <span>${multiple ? 'Один или несколько ответов' : 'Один ответ'}</span>
+                  <span>${hasMatching ? 'Выбор ответов и соответствия' : hasMultiple ? 'Один или несколько ответов' : 'Один ответ'}</span>
                 </div>
                 <button class="button button-primary" data-action="start" data-test="${index}">Начать тест <span class="arrow" aria-hidden="true">→</span></button>
               </div>
@@ -163,12 +183,64 @@ function startTest(test) {
   renderQuestion();
 }
 
+function renderChoiceOptions(options, selected, type, matchId = null) {
+  return options.map((option, position) => `
+    <label class="option">
+      <input type="${type}" name="${matchId === null ? 'answer' : 'matching-answer'}" ${matchId === null ? '' : `data-match-id="${html(matchId)}"`} value="${html(option.id)}" ${selected.has(option.id) ? 'checked' : ''}>
+      <span class="option-letter" aria-hidden="true">${String.fromCharCode(65 + position)}</span>
+      <span class="option-text">${html(option.text)}</span>
+    </label>
+  `).join('');
+}
+
+function renderAnswerOptions(question, selected) {
+  if (question.type !== 'matching') {
+    return `
+      <fieldset class="answer-options" aria-labelledby="question-title" aria-describedby="option-hint">
+        ${renderChoiceOptions(question.options, selected, question.type === 'multiple' ? 'checkbox' : 'radio')}
+      </fieldset>
+    `;
+  }
+
+  return `
+    <div class="matching-options">
+      ${question.matches.map(item => {
+        const chosen = selectedMatchOptions(question, selected, item.id);
+        if (question.matchingMode === 'one_to_one') {
+          return `
+            <label class="matching-group">
+              <span class="matching-legend">${html(item.text)}</span>
+              <select name="matching-answer" data-match-id="${html(item.id)}" class="matching-select">
+                <option value="">Выберите соответствие</option>
+                ${question.options.map(option => `
+                  <option value="${html(option.id)}" ${chosen.has(option.id) ? 'selected' : ''}>${html(option.text)}</option>
+                `).join('')}
+              </select>
+            </label>
+          `;
+        }
+        return `
+          <fieldset class="matching-group">
+            <legend class="matching-legend">${html(item.text)}</legend>
+            <div class="matching-choices">${renderChoiceOptions(question.options, chosen, 'checkbox', item.id)}</div>
+          </fieldset>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
 function renderQuestion() {
   const { questions, index, answers, test } = attempt;
   const question = questions[index];
   const selected = answers.get(question.id) ?? new Set();
   const total = questions.length;
   const isMultiple = question.type === 'multiple';
+  const isMatching = question.type === 'matching';
+  const questionType = isMatching ? 'Соответствие' : isMultiple ? 'Несколько ответов' : 'Один ответ';
+  const hint = isMatching
+    ? (question.matchingMode === 'one_to_one' ? 'Выберите одно соответствие для каждого пункта.' : 'Выберите все подходящие соответствия для каждого пункта.')
+    : isMultiple ? 'Выберите все подходящие варианты.' : 'Выберите один вариант ответа.';
   headerContext.textContent = 'Прохождение теста';
 
   show(`
@@ -189,20 +261,13 @@ function renderQuestion() {
       <section class="question-card view-enter">
         <div class="question-meta">
           <span class="question-index">Вопрос ${index + 1} из ${total}</span>
-          <span class="question-type">${isMultiple ? 'Несколько ответов' : 'Один ответ'}</span>
+          <span class="question-type">${questionType}</span>
         </div>
         <h2 id="question-title" tabindex="-1">${html(question.question)}</h2>
-        <p class="option-hint" id="option-hint">${isMultiple ? 'Выберите все подходящие варианты.' : 'Выберите один вариант ответа.'}</p>
+        <p class="option-hint" id="option-hint">${hint}</p>
         ${question.optionsComplete === false ? '<p class="incomplete-note">На исходном скриншоте видны не все варианты ответа.</p>' : ''}
-        <fieldset class="answer-options" aria-labelledby="question-title" aria-describedby="option-hint">
-          ${question.options.map((option, position) => `
-            <label class="option">
-              <input type="${isMultiple ? 'checkbox' : 'radio'}" name="answer" value="${html(option.id)}" ${selected.has(option.id) ? 'checked' : ''}>
-              <span class="option-letter" aria-hidden="true">${String.fromCharCode(65 + position)}</span>
-              <span class="option-text">${html(option.text)}</span>
-            </label>
-          `).join('')}
-        </fieldset>
+        ${question.answerStatus === 'source_key_uncertain' ? '<p class="incomplete-note">Ключ этого задания требует уточнения.</p>' : ''}
+        ${renderAnswerOptions(question, selected)}
         <div class="quiz-actions">
           <button class="button button-outline" data-action="previous" ${index === 0 ? 'disabled' : ''}><span class="arrow" aria-hidden="true">←</span> Назад</button>
           ${index === total - 1
@@ -351,6 +416,37 @@ function renderResults() {
   renderReview();
 }
 
+function renderReviewedOptions(options, expected, selected) {
+  return options.map(option => {
+    const correct = expected.includes(option.id);
+    const chosen = selected.has(option.id);
+    const state = correct ? 'correct-answer' : chosen ? 'wrong-answer' : '';
+    let label = '';
+    if (correct && chosen) label = 'Ваш ответ · верно';
+    else if (correct) label = 'Правильный ответ';
+    else if (chosen) label = 'Ваш ответ · неверно';
+    return `
+      <div class="review-option ${state}">
+        <span class="mark" aria-hidden="true">${correct ? '✓' : chosen ? '×' : '–'}</span>
+        <span>${html(option.text)}</span>
+        ${label ? `<small>${label}</small>` : ''}
+      </div>
+    `;
+  }).join('');
+}
+
+function renderReviewedAnswer(question, selected) {
+  if (question.type !== 'matching') {
+    return renderReviewedOptions(question.options, question.correctOptionIds, selected);
+  }
+  return question.matches.map(item => `
+    <div class="matching-review-group">
+      <h3 class="matching-legend">${html(item.text)}</h3>
+      ${renderReviewedOptions(question.options, item.correctOptionIds, selectedMatchOptions(question, selected, item.id))}
+    </div>
+  `).join('');
+}
+
 function renderReview() {
   const entries = result.reviews.map((item, index) => ({ ...item, index }));
   const visible = reviewFilter === 'errors' ? entries.filter(item => item.status !== 'correct') : entries;
@@ -369,24 +465,9 @@ function renderReview() {
         <span class="status ${status}">${statusLabels[status]}</span>
       </summary>
       <div class="review-body">
-        ${question.options.map(option => {
-          const correct = question.correctOptionIds.includes(option.id);
-          const chosen = selected.has(option.id);
-          const state = correct ? 'correct-answer' : chosen ? 'wrong-answer' : '';
-          let label = '';
-          if (correct && chosen) label = 'Ваш ответ · верно';
-          else if (correct) label = 'Правильный ответ';
-          else if (chosen) label = 'Ваш ответ · неверно';
-
-          return `
-            <div class="review-option ${state}">
-              <span class="mark" aria-hidden="true">${correct ? '✓' : chosen ? '×' : '–'}</span>
-              <span>${html(option.text)}</span>
-              ${label ? `<small>${label}</small>` : ''}
-            </div>
-          `;
-        }).join('')}
+        ${renderReviewedAnswer(question, selected)}
         ${question.optionsComplete === false ? '<p class="incomplete-note">На исходном скриншоте видны не все варианты ответа.</p>' : ''}
+        ${question.note && question.source ? `<p class="incomplete-note">${html(question.note)}</p>` : ''}
       </div>
     </details>
   `).join('') : '<p class="empty-review">Все ответы правильные!</p>';
@@ -394,9 +475,13 @@ function renderReview() {
 
 app.addEventListener('change', event => {
   const input = event.target;
-  if (view !== 'quiz' || input.name !== 'answer') return;
+  if (view !== 'quiz' || !['answer', 'matching-answer'].includes(input.name)) return;
   const question = attempt.questions[attempt.index];
-  setAnswer(attempt, question, input.value, input.checked);
+  if (input.name === 'matching-answer') {
+    setMatchingAnswer(attempt, question, input.dataset.matchId, input.value, input.checked);
+  } else {
+    setAnswer(attempt, question, input.value, input.checked);
+  }
   updateProgress();
 });
 

@@ -10,10 +10,15 @@ export function shuffled(items) {
 export function createAttempt(test) {
   return {
     test,
-    questions: shuffled(test.questions).map(question => ({
-      ...question,
-      options: shuffled(question.options),
-    })),
+    questions: shuffled(test.questions).map(question => {
+      const versions = [question, ...(question.variants ?? [])];
+      const version = versions[Math.floor(Math.random() * versions.length)];
+      return {
+        ...version,
+        id: question.id,
+        options: shuffled(version.options),
+      };
+    }),
     answers: new Map(),
     index: 0,
   };
@@ -39,8 +44,38 @@ export function setAnswer(attempt, question, optionId, checked) {
   }
 }
 
+function matchingAnswerId(matchId, optionId) {
+  return JSON.stringify([matchId, optionId]);
+}
+
+export function selectedMatchOptions(question, selected, matchId) {
+  return new Set(question.options
+    .filter(option => selected.has(matchingAnswerId(matchId, option.id)))
+    .map(option => option.id));
+}
+
+export function setMatchingAnswer(attempt, question, matchId, optionId, checked) {
+  const selected = new Set(attempt.answers.get(question.id));
+
+  if (question.matchingMode === 'one_to_one') {
+    for (const option of question.options) {
+      selected.delete(matchingAnswerId(matchId, option.id));
+    }
+    if (optionId) selected.add(matchingAnswerId(matchId, optionId));
+  } else {
+    const id = matchingAnswerId(matchId, optionId);
+    if (checked) selected.add(id);
+    else selected.delete(id);
+  }
+
+  if (selected.size > 0) attempt.answers.set(question.id, selected);
+  else attempt.answers.delete(question.id);
+}
+
 export function evaluateQuestion(question, selected = new Set()) {
-  const expected = new Set(question.correctOptionIds);
+  const expected = new Set(question.type === 'matching'
+    ? question.matches.flatMap(item => item.correctOptionIds.map(id => matchingAnswerId(item.id, id)))
+    : question.correctOptionIds);
   const hits = [...selected].filter(id => expected.has(id)).length;
 
   if (selected.size === 0) return 'skipped';

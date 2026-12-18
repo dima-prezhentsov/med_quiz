@@ -1,0 +1,3453 @@
+{
+  "title": "Высшая нервная деятельность — расширенный тест",
+  "sourceDocument": "Норм физ тест.docx",
+  "sourceQuestionCount": 93,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Выработанный ранее условный рефлекс на звонок исчез после многократного усиления условного раздражителя. Это",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 1
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "внешнее торможение"
+        },
+        {
+          "id": "b",
+          "text": "угасание"
+        },
+        {
+          "id": "c",
+          "text": "запаздывание"
+        },
+        {
+          "id": "d",
+          "text": "условный тормоз"
+        },
+        {
+          "id": "e",
+          "text": "запредельное торможение"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Выработанный ранее условный рефлекс на звонок исчез после многократного усиления условного раздражителя. Это:",
+          "type": "single",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 50
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "угасание"
+            },
+            {
+              "id": "b",
+              "text": "запаздывание"
+            },
+            {
+              "id": "c",
+              "text": "запредельное торможение"
+            },
+            {
+              "id": "d",
+              "text": "условный тормоз"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Безусловный рефлекс характеризуется признаками",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 2
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "видовой"
+        },
+        {
+          "id": "b",
+          "text": "индивидуальный"
+        },
+        {
+          "id": "c",
+          "text": "приобретённый"
+        },
+        {
+          "id": "d",
+          "text": "приобретённый индивидуальный"
+        },
+        {
+          "id": "e",
+          "text": "врождённый"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Безусловный рефлекс характеризуется признаками:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 42
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "индивидуальный"
+            },
+            {
+              "id": "b",
+              "text": "видовой"
+            },
+            {
+              "id": "c",
+              "text": "врождённый"
+            },
+            {
+              "id": "d",
+              "text": "приобретённый"
+            }
+          ],
+          "correctOptionIds": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Флегматический тип — это",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 3
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "уравновешенный"
+        },
+        {
+          "id": "b",
+          "text": "сильный"
+        },
+        {
+          "id": "c",
+          "text": "неуравновешенный"
+        },
+        {
+          "id": "d",
+          "text": "инертный"
+        },
+        {
+          "id": "e",
+          "text": "слабый"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "variants": [
+        {
+          "question": "Флегматический тип — это:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 58
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "сильный"
+            },
+            {
+              "id": "b",
+              "text": "уравновешенный"
+            },
+            {
+              "id": "c",
+              "text": "неуравновешенный"
+            },
+            {
+              "id": "d",
+              "text": "инертный"
+            },
+            {
+              "id": "e",
+              "text": "слабый"
+            },
+            {
+              "id": "f",
+              "text": "подвижный"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "После многократного сочетания звонка и пищи у собаки выделяется слюна только на звонок. Это",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 4
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "реакция возбудимой ткани"
+        },
+        {
+          "id": "b",
+          "text": "условный рефлекс 1-го порядка"
+        },
+        {
+          "id": "c",
+          "text": "местный рефлекс"
+        },
+        {
+          "id": "d",
+          "text": "безусловный рефлекс"
+        },
+        {
+          "id": "e",
+          "text": "инстинкт"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "variants": [
+        {
+          "question": "После многократного сочетания звонка и пищи у собаки выделяется слюна только на звонок. Это:",
+          "type": "single",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 40
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "безусловный рефлекс"
+            },
+            {
+              "id": "b",
+              "text": "условный рефлекс I порядка"
+            },
+            {
+              "id": "c",
+              "text": "местный рефлекс"
+            },
+            {
+              "id": "d",
+              "text": "инстинкт"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Условное торможение характеризуется признаками",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 5
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "приобретённое"
+        },
+        {
+          "id": "b",
+          "text": "видовое"
+        },
+        {
+          "id": "c",
+          "text": "врождённое"
+        },
+        {
+          "id": "d",
+          "text": "индивидуальное"
+        },
+        {
+          "id": "e",
+          "text": "врождённое индивидуальное"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "variants": [
+        {
+          "question": "Условное торможение характеризуется признаками:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 43
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "видовое"
+            },
+            {
+              "id": "b",
+              "text": "индивидуальное"
+            },
+            {
+              "id": "c",
+              "text": "врождённое"
+            },
+            {
+              "id": "d",
+              "text": "приобретённое"
+            }
+          ],
+          "correctOptionIds": [
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Речевая функция",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 6
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "является врождённым механизмом человеческого общения"
+        },
+        {
+          "id": "b",
+          "text": "формируется самостоятельно без участия других членов социума"
+        },
+        {
+          "id": "c",
+          "text": "формируется при обязательном участии членов социальной группы"
+        },
+        {
+          "id": "d",
+          "text": "возможно её формирование в любом возрасте"
+        },
+        {
+          "id": "e",
+          "text": "является основой абстрактно-логического мышления"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Речевая функция:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 33
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "основана только на сигналах I сигнальной системы"
+            },
+            {
+              "id": "b",
+              "text": "реализуется речевыми центрами, симметрично расположенными в правом и левом полушарии"
+            },
+            {
+              "id": "c",
+              "text": "у правшей речевые центры расположены в левом полушарии"
+            },
+            {
+              "id": "d",
+              "text": "высшие животные реагируют на речевые сигналы условно-рефлекторными реакциями"
+            }
+          ],
+          "correctOptionIds": [
+            "c",
+            "d"
+          ]
+        },
+        {
+          "question": "Речевая функция:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 66
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "является врождённым механизмом человеческого общения"
+            },
+            {
+              "id": "b",
+              "text": "формируется при обязательном участии членов социальной группы"
+            },
+            {
+              "id": "c",
+              "text": "возможно её формирование в любом возрасте"
+            },
+            {
+              "id": "d",
+              "text": "является основой абстрактно-логического мышления"
+            }
+          ],
+          "correctOptionIds": [
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Условный рефлекс характеризуется признаками",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 7
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "врождённый"
+        },
+        {
+          "id": "b",
+          "text": "индивидуальный"
+        },
+        {
+          "id": "c",
+          "text": "видовой"
+        },
+        {
+          "id": "d",
+          "text": "приобретённый"
+        },
+        {
+          "id": "e",
+          "text": "врождённый видовой"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "variants": [
+        {
+          "question": "Условный рефлекс характеризуется признаками:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 41
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "врождённый"
+            },
+            {
+              "id": "b",
+              "text": "видовой"
+            },
+            {
+              "id": "c",
+              "text": "приобретённый"
+            },
+            {
+              "id": "d",
+              "text": "индивидуальный"
+            }
+          ],
+          "correctOptionIds": [
+            "c",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Консолидация памяти — это",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 8
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "хранение информации в форме кратковременной памяти"
+        },
+        {
+          "id": "b",
+          "text": "искажение ранее полученной информации при поступлении новой"
+        },
+        {
+          "id": "c",
+          "text": "переход информации в долговременную память"
+        },
+        {
+          "id": "d",
+          "text": "восприятие информации несколькими сенсорными системами"
+        },
+        {
+          "id": "e",
+          "text": "утрата информации при действии экстремальных раздражителей"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Эмоциональное напряжение велико, если",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 9
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "информация недостаточна"
+        },
+        {
+          "id": "b",
+          "text": "времени для её удовлетворения недостаточно"
+        },
+        {
+          "id": "c",
+          "text": "информация достаточна"
+        },
+        {
+          "id": "d",
+          "text": "времени достаточно для удовлетворения потребности"
+        },
+        {
+          "id": "e",
+          "text": "потребность актуальна"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Эмоциональное напряжение велико, если:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 62
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "потребность актуальна"
+            },
+            {
+              "id": "b",
+              "text": "времени для её удовлетворения недостаточно"
+            },
+            {
+              "id": "c",
+              "text": "существующая информация соответствует необходимой"
+            },
+            {
+              "id": "d",
+              "text": "существующая энергия меньше необходимой"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Для стадии медленного сна характерны",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 10
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "дельта- и тета-ритмы ЭЭГ"
+        },
+        {
+          "id": "b",
+          "text": "учащение дыхания"
+        },
+        {
+          "id": "c",
+          "text": "повышение тонуса симпатоадреналовой системы"
+        },
+        {
+          "id": "d",
+          "text": "появление сновидений"
+        },
+        {
+          "id": "e",
+          "text": "альфа- и бета-ритмы ЭЭГ"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Эмоции выполняют следующие функции",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 11
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "коммуникативную"
+        },
+        {
+          "id": "b",
+          "text": "побуждающую к действию"
+        },
+        {
+          "id": "c",
+          "text": "аналитическую"
+        },
+        {
+          "id": "d",
+          "text": "мобилизующую резервы организма"
+        },
+        {
+          "id": "e",
+          "text": "оценочную"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Эмоции выполняют следующие функции:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 63
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "оценочную"
+            },
+            {
+              "id": "b",
+              "text": "мобилизующую резервы организма"
+            },
+            {
+              "id": "c",
+              "text": "побуждающую к действию"
+            },
+            {
+              "id": "d",
+              "text": "аналитическую"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "У собаки при виде пищи наблюдается выделение слюны. Это рефлекс",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 12
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "искусственный условный"
+        },
+        {
+          "id": "b",
+          "text": "безусловный пищевой"
+        },
+        {
+          "id": "c",
+          "text": "натуральный условный"
+        },
+        {
+          "id": "d",
+          "text": "зрительный ориентировочный"
+        },
+        {
+          "id": "e",
+          "text": "натуральный безусловный"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "variants": [
+        {
+          "question": "У собаки при виде пищи наблюдается выделение слюны. Это рефлекс:",
+          "type": "single",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 51
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "зрительный ориентировочный"
+            },
+            {
+              "id": "b",
+              "text": "безусловный пищевой"
+            },
+            {
+              "id": "c",
+              "text": "натуральный условный"
+            },
+            {
+              "id": "d",
+              "text": "искусственный условный"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "question": "2-я сигнальная система — речь",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 13
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "это комплекс инстинктов"
+        },
+        {
+          "id": "b",
+          "text": "это врождённая способность человека"
+        },
+        {
+          "id": "c",
+          "text": "приобретается в процессе индивидуального развития"
+        },
+        {
+          "id": "d",
+          "text": "это комплекс безусловных рефлексов"
+        },
+        {
+          "id": "e",
+          "text": "это комплекс условных рефлексов"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "e"
+      ]
+    },
+    {
+      "id": 14,
+      "question": "Сангвинический тип — это",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 14
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "инертный"
+        },
+        {
+          "id": "b",
+          "text": "сильный"
+        },
+        {
+          "id": "c",
+          "text": "неуравновешенный"
+        },
+        {
+          "id": "d",
+          "text": "подвижный"
+        },
+        {
+          "id": "e",
+          "text": "уравновешенный"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d",
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Сангвинический тип — это:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 57
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "сильный"
+            },
+            {
+              "id": "b",
+              "text": "уравновешенный"
+            },
+            {
+              "id": "c",
+              "text": "неуравновешенный"
+            },
+            {
+              "id": "d",
+              "text": "инертный"
+            },
+            {
+              "id": "e",
+              "text": "слабый"
+            },
+            {
+              "id": "f",
+              "text": "подвижный"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b",
+            "f"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Компоненты эмоционального состояния",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 15
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "мимика и жесты"
+        },
+        {
+          "id": "b",
+          "text": "дельта- и тета-ритмы ЭЭГ"
+        },
+        {
+          "id": "c",
+          "text": "вегетативные реакции"
+        },
+        {
+          "id": "d",
+          "text": "субъективное переживание своего отношения к ситуации"
+        },
+        {
+          "id": "e",
+          "text": "двигательные реакции"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d",
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Компоненты эмоционального состояния:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 60
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "вегетативные реакции"
+            },
+            {
+              "id": "b",
+              "text": "субъективное переживание своего отношения к ситуации"
+            },
+            {
+              "id": "c",
+              "text": "двигательные реакции"
+            },
+            {
+              "id": "d",
+              "text": "δ- и θ-ритмы ЭЭГ"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "question": "Уравновешенный тип характеризуется признаками",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 16
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "возбуждение преобладает над торможением"
+        },
+        {
+          "id": "b",
+          "text": "торможение преобладает над возбуждением"
+        },
+        {
+          "id": "c",
+          "text": "возбуждение и торможение выражены одинаково"
+        },
+        {
+          "id": "d",
+          "text": "возбуждение и торможение слабо выражены"
+        },
+        {
+          "id": "e",
+          "text": "сильное возбуждение и сильное торможение"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "variants": [
+        {
+          "question": "Уравновешенный тип характеризуется признаками:",
+          "type": "single",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 55
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "возбуждение преобладает над торможением"
+            },
+            {
+              "id": "b",
+              "text": "торможение преобладает над возбуждением"
+            },
+            {
+              "id": "c",
+              "text": "возбуждение и торможение выражены одинаково"
+            },
+            {
+              "id": "d",
+              "text": "возбуждение и торможение слабо выражены"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "question": "Запредельное торможение условного рефлекса возникает при",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 17
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "низком функциональном уровне ЦНС"
+        },
+        {
+          "id": "b",
+          "text": "неподкреплении условного раздражителя безусловным"
+        },
+        {
+          "id": "c",
+          "text": "действии чрезмерно сильного раздражителя"
+        },
+        {
+          "id": "d",
+          "text": "действии дифференцировочного раздражителя"
+        },
+        {
+          "id": "e",
+          "text": "действии постороннего раздражителя"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ]
+    },
+    {
+      "id": 18,
+      "question": "Консолидация информации происходит при следующих условиях",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 18
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "многократное предъявление информации"
+        },
+        {
+          "id": "b",
+          "text": "высокая значимость этой информации для субъекта"
+        },
+        {
+          "id": "c",
+          "text": "однократное предъявление информации"
+        },
+        {
+          "id": "d",
+          "text": "оптимальное эмоциональное состояние"
+        },
+        {
+          "id": "e",
+          "text": "установка на кратковременное хранение информации"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "variants": [
+        {
+          "question": "Консолидация информации происходит при следующих условиях:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 53
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "однократное предъявление информации"
+            },
+            {
+              "id": "b",
+              "text": "многократное предъявление информации"
+            },
+            {
+              "id": "c",
+              "text": "высокая значимость этой информации для субъекта"
+            },
+            {
+              "id": "d",
+              "text": "оптимальное эмоциональное напряжение"
+            }
+          ],
+          "correctOptionIds": [
+            "b",
+            "c",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Для художественного типа характерно",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 19
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "преимущественное использование стимулов 1-й сигнальной системы"
+        },
+        {
+          "id": "b",
+          "text": "образное мышление"
+        },
+        {
+          "id": "c",
+          "text": "словесно-логическое мышление"
+        },
+        {
+          "id": "d",
+          "text": "преимущественное использование стимулов 2-й сигнальной системы"
+        },
+        {
+          "id": "e",
+          "text": "преимущественное использование речи"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "variants": [
+        {
+          "question": "Для художественного типа характерно:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 56
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "преимущественное использование стимулов I сигнальной системы"
+            },
+            {
+              "id": "b",
+              "text": "преимущественное использование речи"
+            },
+            {
+              "id": "c",
+              "text": "образное мышление"
+            },
+            {
+              "id": "d",
+              "text": "словесно-логическое мышление"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "question": "Угасательное торможение возникает при неподкреплении",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 20
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "условного раздражителя в первые 3–4 мин его воздействия"
+        },
+        {
+          "id": "b",
+          "text": "комбинации условного стимула с другим стимулом"
+        },
+        {
+          "id": "c",
+          "text": "дифференцировочного раздражителя"
+        },
+        {
+          "id": "d",
+          "text": "случайного раздражителя"
+        },
+        {
+          "id": "e",
+          "text": "условного раздражителя"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ]
+    },
+    {
+      "id": 21,
+      "question": "Отсутствие слюноотделения у собаки при виде мяса может возникать вследствие",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 21
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "суточного голодания"
+        },
+        {
+          "id": "b",
+          "text": "потребления ранее только другой пищи (кроме мяса)"
+        },
+        {
+          "id": "c",
+          "text": "воздействия постороннего раздражителя"
+        },
+        {
+          "id": "d",
+          "text": "неподкрепления вида мяса его скармливанием собаке"
+        },
+        {
+          "id": "e",
+          "text": "многократного потребления этой пищи"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "variants": [
+        {
+          "question": "Отсутствие слюноотделения у собаки при виде мяса может возникать вследствие:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 48
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "многократного потребления этой пищи"
+            },
+            {
+              "id": "b",
+              "text": "потребления ранее только другой пищи (кроме мяса)"
+            },
+            {
+              "id": "c",
+              "text": "воздействия постороннего раздражителя"
+            },
+            {
+              "id": "d",
+              "text": "неподкрепления вида мяса его скармливанием собаке"
+            }
+          ],
+          "correctOptionIds": [
+            "b",
+            "c",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "question": "Условия, способствующие развитию сна",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 22
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "действие факторов, обычно сопровождающих отход ко сну"
+        },
+        {
+          "id": "b",
+          "text": "воздействие сильных стимулов на сенсорные системы"
+        },
+        {
+          "id": "c",
+          "text": "увеличение концентрации в крови гипногенных веществ"
+        },
+        {
+          "id": "d",
+          "text": "наличие в коре головного мозга стойкого очага возбуждения"
+        },
+        {
+          "id": "e",
+          "text": "развитие в коре головного мозга длительного условного торможения"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Условия, способствующие развитию сна:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 30
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "ограничение притока сенсорной информации"
+            },
+            {
+              "id": "b",
+              "text": "увеличение притока сенсорной информации"
+            },
+            {
+              "id": "c",
+              "text": "воздействие слабого ритмического раздражителя"
+            },
+            {
+              "id": "d",
+              "text": "воздействие нового раздражителя"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "question": "Условия, способствующие развитию сна:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 65
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "увеличение концентрации в крови гипногенных веществ"
+            },
+            {
+              "id": "b",
+              "text": "действие факторов, обычно сопровождающих отход ко сну"
+            },
+            {
+              "id": "c",
+              "text": "наличие в коре головного мозга стойкого очага возбуждения"
+            },
+            {
+              "id": "d",
+              "text": "развитие в коре головного мозга длительного условного торможения"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "question": "Угасательное торможение возникает при",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 23
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "многократном воздействии только условного раздражителя"
+        },
+        {
+          "id": "b",
+          "text": "действии чрезмерно сильного раздражителя"
+        },
+        {
+          "id": "c",
+          "text": "многократном сочетании условного раздражителя с безусловным"
+        },
+        {
+          "id": "d",
+          "text": "многократном неподкреплении условного раздражителя безусловным"
+        },
+        {
+          "id": "e",
+          "text": "действии постороннего раздражителя"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ]
+    },
+    {
+      "id": 24,
+      "question": "Условия возникновения эмоции",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 24
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "удовлетворение актуальной потребности"
+        },
+        {
+          "id": "b",
+          "text": "одновременное возникновение двух актуальных потребностей"
+        },
+        {
+          "id": "c",
+          "text": "совпадение результата с акцептором результата действия"
+        },
+        {
+          "id": "d",
+          "text": "неудовлетворение актуальной потребности"
+        },
+        {
+          "id": "e",
+          "text": "отсутствие актуальной потребности"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "variants": [
+        {
+          "question": "Условия возникновения эмоции:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 61
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "удовлетворение актуальной потребности"
+            },
+            {
+              "id": "b",
+              "text": "неудовлетворение актуальной потребности"
+            },
+            {
+              "id": "c",
+              "text": "отсутствие актуальной потребности"
+            },
+            {
+              "id": "d",
+              "text": "одновременное возникновение двух актуальных потребностей"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "question": "Прекращение условного рефлекса при многократном его неподкреплении — это",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 25
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "запаздывание"
+        },
+        {
+          "id": "b",
+          "text": "условный тормоз"
+        },
+        {
+          "id": "c",
+          "text": "внешнее торможение"
+        },
+        {
+          "id": "d",
+          "text": "запредельное торможение"
+        },
+        {
+          "id": "e",
+          "text": "угасательное торможение"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Прекращение условного рефлекса при многократном его неподкреплении — это:",
+          "type": "single",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 49
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "внешнее торможение"
+            },
+            {
+              "id": "b",
+              "text": "запредельное торможение"
+            },
+            {
+              "id": "c",
+              "text": "угасательное торможение"
+            },
+            {
+              "id": "d",
+              "text": "запаздывание"
+            }
+          ],
+          "correctOptionIds": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "question": "Память — это",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 26
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "переработка информации и её воспроизведение"
+        },
+        {
+          "id": "b",
+          "text": "переработка информации, воспринятой ранее"
+        },
+        {
+          "id": "c",
+          "text": "хранение информации, воспринятой ранее"
+        },
+        {
+          "id": "d",
+          "text": "совместная деятельность сенсорных систем, анализирующих свойства объекта"
+        },
+        {
+          "id": "e",
+          "text": "восприятие, хранение, переработка и воспроизведение информации, воспринятой ранее"
+        }
+      ],
+      "correctOptionIds": [
+        "e"
+      ],
+      "variants": [
+        {
+          "question": "Память — это:",
+          "type": "single",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 52
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "воспроизведение информации, воспринятой ранее"
+            },
+            {
+              "id": "b",
+              "text": "хранение информации, воспринятой ранее"
+            },
+            {
+              "id": "c",
+              "text": "переработка информации и её воспроизведение"
+            },
+            {
+              "id": "d",
+              "text": "восприятие, хранение и воспроизведение информации, воспринятой ранее"
+            }
+          ],
+          "correctOptionIds": [
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "question": "Замыкание рефлекторной дуги условного рефлекса может происходить в",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_uncertain",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "I",
+        "number": 27
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "коре головного мозга"
+        },
+        {
+          "id": "b",
+          "text": "спинном мозге"
+        },
+        {
+          "id": "c",
+          "text": "продолговатом мозге"
+        },
+        {
+          "id": "d",
+          "text": "в ретикулярной формации"
+        },
+        {
+          "id": "e",
+          "text": "подкорковых структурах"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d",
+        "e"
+      ],
+      "note": "В документе подтверждены ответы «коре головного мозга» и «подкорковых структурах». Вариант «в ретикулярной формации» указан как предполагаемый и требует проверки.",
+      "variants": [
+        {
+          "question": "Замыкание рефлекторной дуги условного рефлекса может происходить в:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 45
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "подкорковых структурах"
+            },
+            {
+              "id": "b",
+              "text": "коре головного мозга"
+            },
+            {
+              "id": "c",
+              "text": "продолговатом мозге"
+            },
+            {
+              "id": "d",
+              "text": "спинном мозге"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "question": "При выработке условного рефлекса у собаки условный раздражитель:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 1
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "подкрепляется безусловным раздражителем"
+        },
+        {
+          "id": "b",
+          "text": "не подкрепляется ничем"
+        },
+        {
+          "id": "c",
+          "text": "подкрепляется индифферентным раздражителем"
+        },
+        {
+          "id": "d",
+          "text": "выработка рефлекса у собаки невозможна"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    {
+      "id": 29,
+      "question": "Безусловное торможение характеризуется признаками:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 2
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "врождённые"
+        },
+        {
+          "id": "b",
+          "text": "индивидуальные"
+        },
+        {
+          "id": "c",
+          "text": "приобретённые"
+        },
+        {
+          "id": "d",
+          "text": "видовые"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ]
+    },
+    {
+      "id": 30,
+      "question": "Для выработки условного рефлекса необходимо, чтобы условный раздражитель:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 3
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "действовал одновременно с безусловным"
+        },
+        {
+          "id": "b",
+          "text": "предшествовал действию безусловного"
+        },
+        {
+          "id": "c",
+          "text": "действовал после безусловного"
+        },
+        {
+          "id": "d",
+          "text": "не действовал вообще"
+        },
+        {
+          "id": "e",
+          "text": "действовал до и во время действия безусловного раздражителя"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "e"
+      ]
+    },
+    {
+      "id": 31,
+      "question": "Для выработки угасательного торможения необходимо, чтобы безусловный раздражитель:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 4
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "действовал одновременно с условным"
+        },
+        {
+          "id": "b",
+          "text": "действовал раньше условного"
+        },
+        {
+          "id": "c",
+          "text": "действовал после условного"
+        },
+        {
+          "id": "d",
+          "text": "не действовал вообще"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ]
+    },
+    {
+      "id": 32,
+      "question": "К видам безусловного торможения относятся:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 5
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "угасание"
+        },
+        {
+          "id": "b",
+          "text": "запредельное торможение"
+        },
+        {
+          "id": "c",
+          "text": "дифференцировочное торможение"
+        },
+        {
+          "id": "d",
+          "text": "внешнее торможение"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ]
+    },
+    {
+      "id": 33,
+      "question": "К видам условного торможения относятся:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 6
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "внешнее торможение"
+        },
+        {
+          "id": "b",
+          "text": "условный тормоз"
+        },
+        {
+          "id": "c",
+          "text": "запаздывание"
+        },
+        {
+          "id": "d",
+          "text": "угасание"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "id": 34,
+      "question": "Внешнее торможение условного рефлекса возникает:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 7
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "при неподкреплении условного раздражителя безусловным"
+        },
+        {
+          "id": "b",
+          "text": "при действии постороннего раздражителя во время осуществления условного рефлекса"
+        },
+        {
+          "id": "c",
+          "text": "при действии чрезмерно сильного раздражителя"
+        },
+        {
+          "id": "d",
+          "text": "при низком функциональном уровне ЦНС"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    {
+      "id": 35,
+      "question": "Дифференцировочное торможение возникает:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 8
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "при неподкреплении условного раздражителя"
+        },
+        {
+          "id": "b",
+          "text": "при неподкреплении раздражителя, сходного с условным"
+        },
+        {
+          "id": "c",
+          "text": "при неподкреплении условного раздражителя в первые 2–3 мин его действия"
+        },
+        {
+          "id": "d",
+          "text": "при неподкреплении комбинации условного стимула с другим стимулом"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    {
+      "id": 36,
+      "question": "Динамический стереотип — это:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 9
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "однотипные ответы на многократно предъявляемый условный раздражитель"
+        },
+        {
+          "id": "b",
+          "text": "комплекс стандартных ответов на многократно предъявляемые в определённой последовательности и подкрепляемые условные раздражители"
+        },
+        {
+          "id": "c",
+          "text": "изолированные условные рефлексы, возникающие при действии ранее подкрепляемых условных раздражителей"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    {
+      "id": 37,
+      "question": "Если условный раздражитель многократно подкреплять безусловным, а сходный с ним — не подкреплять, то:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 10
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "выработается условный рефлекс на подкрепляемый раздражитель"
+        },
+        {
+          "id": "b",
+          "text": "не выработается условный рефлекс"
+        },
+        {
+          "id": "c",
+          "text": "выработается условный рефлекс на неподкрепляемый раздражитель"
+        },
+        {
+          "id": "d",
+          "text": "выработается дифференцировочное торможение на неподкрепляемый раздражитель"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ]
+    },
+    {
+      "id": 38,
+      "question": "Прекращение условного рефлекса при появлении постороннего раздражителя — это торможение:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 11
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "дифференцировочное"
+        },
+        {
+          "id": "b",
+          "text": "угасательное"
+        },
+        {
+          "id": "c",
+          "text": "внешнее"
+        },
+        {
+          "id": "d",
+          "text": "запредельное"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ]
+    },
+    {
+      "id": 39,
+      "question": "Если многократно сочетать звонок и раздражение конечности током у собаки, то в ответ на звонок возникает:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 12
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "ориентировочный слуховой рефлекс"
+        },
+        {
+          "id": "b",
+          "text": "отдёргивание раздражаемой ранее конечности"
+        },
+        {
+          "id": "c",
+          "text": "слюноотделение"
+        },
+        {
+          "id": "d",
+          "text": "торможение отдёргивания конечности"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": 40,
+      "question": "При однократном введении пищи через фистулу в желудок наблюдается секреция желудочного сока. Это рефлекс:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 13
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "натуральный условный"
+        },
+        {
+          "id": "b",
+          "text": "безусловный секреторный"
+        },
+        {
+          "id": "c",
+          "text": "искусственный условный"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    {
+      "id": 41,
+      "question": "Для кратковременной памяти характерно:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 14
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "хранение информации не более 30 мин"
+        },
+        {
+          "id": "b",
+          "text": "хранение информации неограниченно долго"
+        },
+        {
+          "id": "c",
+          "text": "сохранность информации при действии экстремальных раздражителей"
+        },
+        {
+          "id": "d",
+          "text": "утрата информации при действии экстремальных раздражителей"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ]
+    },
+    {
+      "id": 42,
+      "question": "В основе механизма долговременной памяти лежат процессы:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 15
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "циркуляция импульсов по замкнутым цепям нейронов"
+        },
+        {
+          "id": "b",
+          "text": "синтез белков и пептидов в нейронах"
+        },
+        {
+          "id": "c",
+          "text": "структурные преобразования в нейронных цепях, облегчающие передачу возбуждения"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "id": 43,
+      "question": "Тип высшей нервной деятельности определяется по оценке следующих особенностей возбуждения и торможения:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 16
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "подвижности"
+        },
+        {
+          "id": "b",
+          "text": "эмоциональности"
+        },
+        {
+          "id": "c",
+          "text": "силы"
+        },
+        {
+          "id": "d",
+          "text": "уравновешенности"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "id": 44,
+      "question": "Сила возбуждения характеризуется признаками:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 17
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "высокая скорость выработки условных рефлексов"
+        },
+        {
+          "id": "b",
+          "text": "низкая скорость выработки условных рефлексов"
+        },
+        {
+          "id": "c",
+          "text": "высокая прочность условных рефлексов"
+        },
+        {
+          "id": "d",
+          "text": "быстрое угасание условных рефлексов"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ]
+    },
+    {
+      "id": 45,
+      "question": "Сила тормозного процесса характеризуется признаками:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 18
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "быстрая выработка условного рефлекса"
+        },
+        {
+          "id": "b",
+          "text": "быстрая выработка дифференцировочного торможения"
+        },
+        {
+          "id": "c",
+          "text": "прочность условных рефлексов"
+        },
+        {
+          "id": "d",
+          "text": "прочность выработанного запаздывательного торможения"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ]
+    },
+    {
+      "id": 46,
+      "question": "Подвижность нервных процессов характеризуется признаками:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 19
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "быстрая выработка условного рефлекса"
+        },
+        {
+          "id": "b",
+          "text": "быстрая выработка дифференцировочного торможения"
+        },
+        {
+          "id": "c",
+          "text": "быстрая переделка тормозного условного раздражителя в возбуждающий"
+        },
+        {
+          "id": "d",
+          "text": "быстрая смена возбудительного и тормозного процессов"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "id": 47,
+      "question": "Для мыслительного типа характерно:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_uncertain",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 20
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "преимущественное использование стимулов II сигнальной системы"
+        },
+        {
+          "id": "b",
+          "text": "образное мышление"
+        },
+        {
+          "id": "c",
+          "text": "абстрактное мышление"
+        },
+        {
+          "id": "d",
+          "text": "словесно-логическое мышление"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "note": "Ключ документа включает ответы про II сигнальную систему и абстрактное мышление. Словесно-логическое мышление также обосновано по теории и требует уточнения по ключу кафедры."
+    },
+    {
+      "id": 48,
+      "question": "Холерический тип — это:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 21
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "уравновешенный"
+        },
+        {
+          "id": "b",
+          "text": "неуравновешенный"
+        },
+        {
+          "id": "c",
+          "text": "сильный"
+        },
+        {
+          "id": "d",
+          "text": "подвижный"
+        },
+        {
+          "id": "e",
+          "text": "слабый"
+        },
+        {
+          "id": "f",
+          "text": "инертный"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "id": 49,
+      "question": "Условия возникновения отрицательной эмоции:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 22
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "существующая информация меньше необходимой"
+        },
+        {
+          "id": "b",
+          "text": "существующая информация равна необходимой"
+        },
+        {
+          "id": "c",
+          "text": "актуальная потребность удовлетворена"
+        },
+        {
+          "id": "d",
+          "text": "актуальная потребность не удовлетворена"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ]
+    },
+    {
+      "id": 50,
+      "question": "Условия возникновения положительной эмоции:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 23
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "время, необходимое для удовлетворения потребности, меньше, чем существующее"
+        },
+        {
+          "id": "b",
+          "text": "время, необходимое для удовлетворения потребности, больше, чем существующее"
+        },
+        {
+          "id": "c",
+          "text": "актуальная потребность удовлетворена"
+        },
+        {
+          "id": "d",
+          "text": "актуальная потребность не удовлетворена"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "variants": [
+        {
+          "question": "Условия возникновения положительной эмоции:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 24
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "энергия, необходимая для удовлетворения потребности, меньше, чем существующая"
+            },
+            {
+              "id": "b",
+              "text": "энергия, необходимая для удовлетворения потребности, больше, чем существующая"
+            },
+            {
+              "id": "c",
+              "text": "потребность, которая была удовлетворена, не была актуальной"
+            },
+            {
+              "id": "d",
+              "text": "потребность, которая удовлетворена, была актуальной"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "question": "Эмоциональное напряжение не возникает, если:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 25
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "потребность актуальна"
+        },
+        {
+          "id": "b",
+          "text": "актуальные потребности отсутствуют"
+        },
+        {
+          "id": "c",
+          "text": "время, энергия, информация достаточны для удовлетворения потребности"
+        },
+        {
+          "id": "d",
+          "text": "время, энергия, информация недостаточны для удовлетворения потребности"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "id": 52,
+      "question": "Стеническая эмоция характеризуется признаками:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 26
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "АД повышено"
+        },
+        {
+          "id": "b",
+          "text": "уровень адреналина в крови повышен"
+        },
+        {
+          "id": "c",
+          "text": "вегетативные реакции отсутствуют"
+        },
+        {
+          "id": "d",
+          "text": "двигательные реакции максимальны"
+        },
+        {
+          "id": "e",
+          "text": "двигательные реакции отсутствуют"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ]
+    },
+    {
+      "id": 53,
+      "question": "Сон — это:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_uncertain",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 27
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "разлитое торможение коры и подкорки"
+        },
+        {
+          "id": "b",
+          "text": "особая форма деятельности мозга с частичным сохранением его сенсорной и произвольной моторной функций"
+        },
+        {
+          "id": "c",
+          "text": "особая форма деятельности мозга с полным выключением его сенсорной и произвольной моторной функций"
+        },
+        {
+          "id": "d",
+          "text": "полный покой и отдых высших отделов головного мозга"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "note": "Ключ документа указывает полное выключение сенсорной и произвольной моторной функций. В примечании документа отмечено, что по современной физиологии точнее вариант с частичным сохранением этих функций. Требуется уточнение по ключу кафедры."
+    },
+    {
+      "id": 54,
+      "question": "Для стадии быстрого сна характерно:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 28
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "δ-ритм ЭЭГ"
+        },
+        {
+          "id": "b",
+          "text": "повышение АД"
+        },
+        {
+          "id": "c",
+          "text": "быстрые движения глаз"
+        },
+        {
+          "id": "d",
+          "text": "отсутствие сновидений"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ],
+      "variants": [
+        {
+          "question": "Для стадии быстрого сна характерно:",
+          "type": "multiple",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 29
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "быстрые движения глаз"
+            },
+            {
+              "id": "b",
+              "text": "продолжительность около 15 мин"
+            },
+            {
+              "id": "c",
+              "text": "«царство вагуса»"
+            },
+            {
+              "id": "d",
+              "text": "«вегетативная буря»"
+            }
+          ],
+          "correctOptionIds": [
+            "a",
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "question": "Физиологические механизмы, участвующие в реализации внимания:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 31
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "ориентировочный рефлекс"
+        },
+        {
+          "id": "b",
+          "text": "торможение восходящих активирующих влияний ретикулярной формации"
+        },
+        {
+          "id": "c",
+          "text": "активация неспецифических ядер таламуса потоком импульсов от соответствующей сенсорной системы"
+        },
+        {
+          "id": "d",
+          "text": "повышение тонуса активирующих ядер ретикулярной формации ствола головного мозга"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "id": 56,
+      "question": "Мышление:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 32
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "обязательно использует энграммы, сформированные в процессе работы сенсорных систем"
+        },
+        {
+          "id": "b",
+          "text": "это оперирование информацией с целью получения новой информации, недоступной прямому чувственному восприятию"
+        },
+        {
+          "id": "c",
+          "text": "не является необходимым для реализации поведенческого акта"
+        },
+        {
+          "id": "d",
+          "text": "подразделяется на абстрактно-логическое, наглядно-действенное и конкретно-образное"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ]
+    },
+    {
+      "id": 57,
+      "question": "Установить соответствие между типом внимания и его характеристиками.",
+      "type": "matching",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 34
+      },
+      "matchingMode": "one_to_many",
+      "matches": [
+        {
+          "id": "1",
+          "text": "Непроизвольное",
+          "correctOptionIds": [
+            "b"
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Произвольное",
+          "correctOptionIds": [
+            "a",
+            "c",
+            "d"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "Приобретённое"
+        },
+        {
+          "id": "b",
+          "text": "Врождённое"
+        },
+        {
+          "id": "c",
+          "text": "Индивидуальное"
+        },
+        {
+          "id": "d",
+          "text": "Формируется в процессе взаимодействия с окружающей средой, в процессе обучения"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "question": "Установить соответствие между характеристиками внимания и определениями.",
+      "type": "matching",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 35
+      },
+      "matchingMode": "one_to_one",
+      "matches": [
+        {
+          "id": "1",
+          "text": "Концентрация",
+          "correctOptionIds": [
+            "b"
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Устойчивость",
+          "correctOptionIds": [
+            "d"
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Объём",
+          "correctOptionIds": [
+            "c"
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Переключаемость",
+          "correctOptionIds": [
+            "a"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "Способность быстро переключать внимание с одних объектов или процессов на другие"
+        },
+        {
+          "id": "b",
+          "text": "Объединение всех психических функций на определённом объекте или процессе"
+        },
+        {
+          "id": "c",
+          "text": "Количество объектов, одновременно включаемых в сферу внимания"
+        },
+        {
+          "id": "d",
+          "text": "Способность длительно удерживать внимание на определённых объектах или процессах"
+        }
+      ],
+      "note": "Ответы на это задание в документе определены по теории."
+    },
+    {
+      "id": 59,
+      "question": "Установить соответствие между видом сигнальной системы и её характеристиками.",
+      "type": "matching",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 36
+      },
+      "matchingMode": "one_to_many",
+      "matches": [
+        {
+          "id": "1",
+          "text": "Первая",
+          "correctOptionIds": [
+            "a",
+            "b",
+            "d",
+            "f"
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Вторая",
+          "correctOptionIds": [
+            "c",
+            "e"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "Формируется на ранних этапах развития индивидуума"
+        },
+        {
+          "id": "b",
+          "text": "Представлена реальными объектами окружающего мира и их энграммами, формирующимися в коре и подкорковых структурах головного мозга"
+        },
+        {
+          "id": "c",
+          "text": "Представлена символами, обозначающими объекты и процессы окружающего мира и собственного организма"
+        },
+        {
+          "id": "d",
+          "text": "Формируется у человека и у животных"
+        },
+        {
+          "id": "e",
+          "text": "Служит основой для абстрактного мышления"
+        },
+        {
+          "id": "f",
+          "text": "Служит основой для конкретно-образного мышления"
+        }
+      ],
+      "note": "Ответы на это задание в документе определены по теории."
+    },
+    {
+      "id": 60,
+      "question": "Установить соответствие между видом мышления и его свойствами.",
+      "type": "matching",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 37
+      },
+      "matchingMode": "one_to_many",
+      "matches": [
+        {
+          "id": "1",
+          "text": "Абстрактно-логическое",
+          "correctOptionIds": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Конкретно-образное",
+          "correctOptionIds": [
+            "a",
+            "c"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "Характерно для человека и животных"
+        },
+        {
+          "id": "b",
+          "text": "Характерно только для человека"
+        },
+        {
+          "id": "c",
+          "text": "Оперирует энграммами объектов окружающего мира"
+        },
+        {
+          "id": "d",
+          "text": "Основано на II сигнальной системе"
+        }
+      ],
+      "note": "Ответы на это задание в документе определены по теории."
+    },
+    {
+      "id": 61,
+      "question": "Установить соответствие между симптомом и характером нарушения речевой функции.",
+      "type": "matching",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 38
+      },
+      "matchingMode": "one_to_one",
+      "matches": [
+        {
+          "id": "1",
+          "text": "Агнозия",
+          "correctOptionIds": [
+            "c"
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Афазия",
+          "correctOptionIds": [
+            "b"
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Аграфия",
+          "correctOptionIds": [
+            "d"
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Амнезия",
+          "correctOptionIds": [
+            "a"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "Забывание слов"
+        },
+        {
+          "id": "b",
+          "text": "Нарушение речи"
+        },
+        {
+          "id": "c",
+          "text": "Неспособность узнавать слова"
+        },
+        {
+          "id": "d",
+          "text": "Нарушение письма"
+        }
+      ],
+      "note": "Ответы на это задание в документе определены по теории."
+    },
+    {
+      "id": 62,
+      "question": "Установить соответствие между центром речи и его локализацией.",
+      "type": "matching",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 39
+      },
+      "matchingMode": "one_to_one",
+      "matches": [
+        {
+          "id": "1",
+          "text": "Оптический",
+          "correctOptionIds": [
+            "c"
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Двигательный (центр Брока)",
+          "correctOptionIds": [
+            "a"
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Акустический (центр Вернике)",
+          "correctOptionIds": [
+            "b"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "У основания нижней фронтальной извилины"
+        },
+        {
+          "id": "b",
+          "text": "В задней трети верхней височной извилины"
+        },
+        {
+          "id": "c",
+          "text": "В угловой извилине"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "question": "Запредельное торможение условного рефлекса возникает:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 44
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "при действии постороннего раздражителя"
+        },
+        {
+          "id": "b",
+          "text": "при неподкреплении условного раздражителя безусловным"
+        },
+        {
+          "id": "c",
+          "text": "при действии чрезмерно сильного раздражителя"
+        },
+        {
+          "id": "d",
+          "text": "при низком функциональном уровне ЦНС"
+        }
+      ],
+      "correctOptionIds": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "id": 64,
+      "question": "Угасательное торможение возникает:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 46
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "при многократном неподкреплении условного раздражителя безусловным"
+        },
+        {
+          "id": "b",
+          "text": "при действии постороннего раздражителя"
+        },
+        {
+          "id": "c",
+          "text": "при действии чрезмерно сильного раздражителя"
+        },
+        {
+          "id": "d",
+          "text": "при многократном сочетании условного раздражителя с безусловным"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "variants": [
+        {
+          "question": "Угасательное торможение возникает:",
+          "type": "single",
+          "optionsComplete": true,
+          "answerStatus": "source_key_unverified",
+          "source": {
+            "document": "Норм физ тест.docx",
+            "section": "II",
+            "number": 47
+          },
+          "options": [
+            {
+              "id": "a",
+              "text": "при неподкреплении дифференцировочного раздражителя"
+            },
+            {
+              "id": "b",
+              "text": "при неподкреплении условного раздражителя"
+            },
+            {
+              "id": "c",
+              "text": "при неподкреплении комбинации условного стимула с другим стимулом"
+            },
+            {
+              "id": "d",
+              "text": "при неподкреплении условного раздражителя в первые 2–3 мин его воздействия"
+            }
+          ],
+          "correctOptionIds": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "question": "Консолидация информации — это:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 54
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "хранение информации в форме кратковременной памяти"
+        },
+        {
+          "id": "b",
+          "text": "переход информации в долговременную память"
+        },
+        {
+          "id": "c",
+          "text": "утрата информации при действии экстремальных раздражителей"
+        },
+        {
+          "id": "d",
+          "text": "искажение ранее полученной информации при поступлении новой"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    {
+      "id": 66,
+      "question": "II сигнальная система — речь:",
+      "type": "multiple",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 59
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "является врождённой способностью человека"
+        },
+        {
+          "id": "b",
+          "text": "приобретается в процессе индивидуального развития"
+        },
+        {
+          "id": "c",
+          "text": "является комплексом условных рефлексов"
+        },
+        {
+          "id": "d",
+          "text": "является комплексом безусловных рефлексов"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "id": 67,
+      "question": "Для стадии медленного сна характерно:",
+      "type": "single",
+      "optionsComplete": true,
+      "answerStatus": "source_key_unverified",
+      "source": {
+        "document": "Норм физ тест.docx",
+        "section": "II",
+        "number": 64
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "δ- и θ-ритмы ЭЭГ"
+        },
+        {
+          "id": "b",
+          "text": "α- и β-ритмы ЭЭГ"
+        },
+        {
+          "id": "c",
+          "text": "появление сновидений"
+        },
+        {
+          "id": "d",
+          "text": "учащение дыхания"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  ]
+}
