@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ed">
+  <meta name="description" content="Тренажёр для подготовки к медицинским тестам">
+  <title>MedQuiz — медицинские тесты</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="brand" id="home-button" type="button" aria-label="MedQuiz, все тесты">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>med<span class="brand-accent">quiz</span><span class="brand-dot">.</span></span>
+      </button>
+      <span class="header-label">Тренажёр медицинских тестов</span>
+      <span id="header-context" class="header-context"></span>
+    </div>
+  </header>
+
+  <main id="app" class="page">
+    <p class="loading" role="status">Загружаем тесты…</p>
+  </main>
+
+  <dialog id="confirm-dialog" class="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-message"></p>
+      <div class="dialog-actions">
+        <button class="button button-outline" value="cancel" autofocus>Отмена</button>
+        <button class="button button-primary" value="confirm" id="confirm-action">Подтвердить</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript>Для прохождения тестов включите JavaScript в браузере.</noscript>
+</body>
+</html>
