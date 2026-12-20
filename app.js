@@ -1,10 +1,12 @@
 import { createAttempt, setAnswer, evaluateAttempt, setMatchingAnswer, selectedMatchOptions } from './quiz-core.js';
+import { createStudyMode, studyStats, validateStudyBank } from './study.js';
 
 const app = document.querySelector('#app');
 const headerContext = document.querySelector('#header-context');
 const dialog = document.querySelector('#confirm-dialog');
 
 let tests = [];
+let studyDecks = [];
 let attempt = null;
 let result = null;
 let view = 'catalog';
@@ -42,8 +44,10 @@ function show(markup, focusId) {
   if (focusId) document.getElementById(focusId)?.focus({ preventScroll: true });
 }
 
+const study = createStudyMode({ show, html, headerContext, askConfirmation });
+
 async function loadJSON(path) {
-  const response = await fetch(new URL(path, import.meta.url));
+  const response = await fetch(new URL(path, import.meta.url), { cache: 'no-cache' });
   if (!response.ok) throw new Error(`Не удалось загрузить ${path} (HTTP ${response.status})`);
   return response.json();
 }
@@ -103,12 +107,18 @@ async function loadTests() {
 
     const loaded = await Promise.allSettled(catalog.map(async entry => {
       const bank = await loadJSON(entry.bank);
+      if (entry.type === 'flashcards') {
+        validateStudyBank(bank);
+        return { ...entry, ...bank };
+      }
       validateBank(bank);
       return { ...entry, title: bank.title, questions: bank.questions };
     }));
 
-    tests = loaded.flatMap(item => item.status === 'fulfilled' ? [item.value] : []);
-    const failed = loaded.length - tests.length;
+    const entries = loaded.flatMap(item => item.status === 'fulfilled' ? [item.value] : []);
+    tests = entries.filter(entry => entry.type !== 'flashcards');
+    studyDecks = entries.filter(entry => entry.type === 'flashcards');
+    const failed = loaded.length - entries.length;
     renderCatalog({ failed });
   } catch (error) {
     console.error(error);
@@ -126,21 +136,44 @@ function renderCatalog({ failed = 0 } = {}) {
   view = 'catalog';
   attempt = null;
   result = null;
-  headerContext.textContent = 'Библиотека тестов';
-  const total = tests.reduce((sum, test) => sum + test.questions.length, 0);
+  headerContext.textContent = 'Библиотека';
+  const total = [...tests, ...studyDecks].reduce((sum, test) => sum + test.questions.length, 0);
 
   show(`
     <section class="catalog-intro view-enter">
       <div>
-        <p class="eyebrow">Подготовка к тестам</p>
-        <h1 class="catalog-title" id="catalog-title" tabindex="-1">Медицинские тесты</h1>
-        <p>Выберите тему, пройдите тест и разберите ошибки.</p>
+        <p class="eyebrow">Подготовка к занятиям</p>
+        <h1 class="catalog-title" id="catalog-title" tabindex="-1">Медицинский тренажёр</h1>
+        <p>Учите вопросы с карточками, проходите тесты и разбирайте ошибки.</p>
       </div>
       <div class="library-stat">
         <strong>${total}</strong>
         <span>${plural(total, ['вопрос в библиотеке', 'вопроса в библиотеке', 'вопросов в библиотеке'])}</span>
       </div>
     </section>
+    ${studyDecks.length ? `
+      <section class="study-catalog" aria-labelledby="study-heading">
+        <div class="section-heading"><h2 id="study-heading">Коллоквиумы</h2><span>Карточки</span></div>
+        ${studyDecks.map((deck, index) => {
+          const stats = studyStats(deck);
+          const percent = Math.round(stats.known / deck.questions.length * 100);
+          return `<article class="study-feature view-enter">
+            <div>
+              <span class="eyebrow">${html(deck.category)}</span>
+              <h3>${html(deck.title)}</h3>
+              <p>${html(deck.description)}</p>
+              <div class="test-meta"><span><strong>${questionCount(deck.questions.length)}</strong></span><span>${deck.blocks.length} блока</span></div>
+              <button class="button button-lime" data-action="open-study" data-deck="${index}">${stats.known + stats.partial + stats.unknown ? 'Продолжить подготовку' : 'Учить карточки'} <span aria-hidden="true">→</span></button>
+            </div>
+            <div class="study-feature-stat">
+              <div class="study-feature-count"><strong>${percent}%</strong><span>уверенно знаю</span></div>
+              <div class="progress-track"><div class="progress-fill" style="width:${percent}%"></div></div>
+              <span>${stats.known} из ${deck.questions.length} вопросов</span>
+            </div>
+          </article>`;
+        }).join('')}
+      </section>
+    ` : ''}
     <section aria-labelledby="available-heading">
       <div class="section-heading">
         <h2 id="available-heading">Доступные тесты</h2>
@@ -171,7 +204,7 @@ function renderCatalog({ failed = 0 } = {}) {
         }).join('')}
       </div>
       ${tests.length === 0 ? '<p class="empty-review">Пока нет доступных тестов.</p>' : ''}
-      ${failed ? `<p class="empty-review">Не удалось загрузить ${failed} ${plural(failed, ['тест', 'теста', 'тестов'])}. <button class="back-link" data-action="reload">Повторить</button></p>` : ''}
+      ${failed ? `<p class="empty-review">Не удалось загрузить часть материалов (${failed}). <button class="back-link" data-action="reload">Повторить</button></p>` : ''}
     </section>
   `, 'catalog-title');
 }
@@ -489,7 +522,16 @@ app.addEventListener('click', event => {
   const button = event.target.closest('button[data-action]');
   if (!button || button.disabled) return;
 
+  if (view === 'study' && button.dataset.action.startsWith('study-')) {
+    study.handle(button);
+    return;
+  }
+
   switch (button.dataset.action) {
+    case 'open-study':
+      view = 'study';
+      study.open(studyDecks[Number(button.dataset.deck)]);
+      break;
     case 'start': startTest(tests[Number(button.dataset.test)]); break;
     case 'previous': goToQuestion(attempt.index - 1); break;
     case 'next': goToQuestion(attempt.index + 1); break;
